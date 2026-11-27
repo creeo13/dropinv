@@ -1,0 +1,2466 @@
+A Zx
+A000
+A4x
+A8z
+Abcdef
+Abcdefghijklmnopqrstuvwxyz
+Abcdefghijklmnopqrstuvwxyz0123456789
+Acacia Boat
+Acacia Button
+Acacia Chest Boat
+Acacia Door
+Acacia Door Item
+Acacia Fence
+Acacia Fence Gate
+Acacia Hanging Sign
+Acacia Leaves
+Acacia Log
+Acacia Plank
+Acacia Planks
+Acacia Pressure Plate
+Acacia Sapling
+Acacia Sign
+Acacia Slab
+Acacia Stairs
+Acacia Trapdoor
+Acacia Wall Hanging Sign
+Acacia Wall Sign
+Acacia Wood
+Activator Rail
+Aes
+Aid
+Air
+Allay Spawn Egg
+Allium
+Alphanumeric
+Amethyst Block
+Amethyst Cluster
+Amethyst Shard
+Ampersand
+Ancient Debris
+Andesite
+Andesite Slab
+Andesite Stairs
+Andesite Wall
+Angler Pottery Sherd
+Ansi92e
+Ansi92f
+Ansi92i
+Anvil
+Any Marker
+Any Non Null Marker
+Aoy
+Api
+Api Compatibility List
+Apie
+Aplha
+Apple
+Archer Pottery Sherd
+Armadillo Scute
+Armadillo Spawn Egg
+Armor Stand
+Arms Up Pottery Sherd
+Arrow
+Asc
+Asterisk
+Asy
+At Symbol
+Attached Melon Stem
+Attached Pumpkin Stem
+Axolotl Bucket
+Axolotl Spawn Egg
+Azalea
+Azalea Leaves
+Azure Bluet
+B Zx
+B2l
+B73
+B7c
+B87
+Back Slash
+Baked Potato
+Bamboo
+Bamboo Block
+Bamboo Button
+Bamboo Chest Raft
+Bamboo Door
+Bamboo Fence
+Bamboo Fence Gate
+Bamboo Hanging Sign
+Bamboo Mosaic
+Bamboo Mosaic Slab
+Bamboo Mosaic Stairs
+Bamboo Plank
+Bamboo Planks
+Bamboo Pressure Plate
+Bamboo Raft
+Bamboo Raft with Chest
+Bamboo Sapling
+Bamboo Sign
+Bamboo Slab
+Bamboo Stairs
+Bamboo Trapdoor
+Bamboo Wall Hanging Sign
+Bamboo Wall Sign
+Banner
+Barrel
+Barrier
+Basalt
+Bat Spawn Egg
+Beacon
+Bed
+Bed Block
+Bedrock
+Bee Hive
+Bee Nest
+Bee Spawn Egg
+Beef
+Beehive
+Beetroot
+Beetroot Block
+Beetroot Seeds
+Beetroot Soup
+Beetroots
+Bell
+Big Dripleaf
+Big Dripleaf Stem
+Bii
+Biii
+Biiil
+Bil
+Birch Boat
+Birch Button
+Birch Chest Boat
+Birch Door
+Birch Door Item
+Birch Fence
+Birch Fence Gate
+Birch Hanging Sign
+Birch Leaves
+Birch Log
+Birch Plank
+Birch Planks
+Birch Pressure Plate
+Birch Sapling
+Birch Sign
+Birch Slab
+Birch Stairs
+Birch Trapdoor
+Birch Wall Hanging Sign
+Birch Wall Sign
+Birch Wood
+Birch Wood Stairs
+Biz
+Black Banner
+Black Bed
+Black Bundle
+Black Candle
+Black Candle Cake
+Black Carpet
+Black Concrete
+Black Concrete Powder
+Black Dye
+Black Glazed Terracotta
+Black Shulker Box
+Black Stained Glass
+Black Stained Glass Pane
+Black Terracotta
+Black Wall Banner
+Black Wool
+Blackstone
+Blackstone Slab
+Blackstone Stairs
+Blackstone Wall
+Blade Pottery Sherd
+Blast Furnace
+Blaze Powder
+Blaze Rod
+Blaze Spawn Egg
+Block of Amethyst
+Block of Bamboo
+Block of Coal
+Block of Copper
+Block of Diamond
+Block of Emerald
+Block of Gold
+Block of Iron
+Block of Lapis Lazuli
+Block of Netherite
+Block of Quartz
+Block of Raw Copper
+Block of Raw Gold
+Block of Raw Iron
+Block of Redstone
+Block of Resin
+Blood
+Blu
+Blue Banner
+Blue Bed
+Blue Bundle
+Blue Candle
+Blue Candle Cake
+Blue Carpet
+Blue Concrete
+Blue Concrete Powder
+Blue Dye
+Blue Glazed Terracotta
+Blue Ice
+Blue Orchid
+Blue Shulker Box
+Blue Stained Glass
+Blue Stained Glass Pane
+Blue Terracotta
+Blue Wall Banner
+Blue Wool
+Boat
+Boat Acacia
+Boat Birch
+Boat Dark Oak
+Boat Jungle
+Boat Spruce
+Bogged Spawn Egg
+Bolt Armor Trim Smithing Template
+Bone
+Bone Block
+Bone Meal
+Book
+Book And Quill
+Book and Quill
+Bookshelf
+Boolean
+Bordure Indented Banner Pattern
+Bow
+Bowl
+Brain Coral
+Brain Coral Block
+Brain Coral Fan
+Brain Coral Wall Fan
+Bread
+Breeze Rod
+Breeze Spawn Egg
+Brewer Pottery Sherd
+Brewing Stand
+Brewing Stand Item
+Brick
+Brick Slab
+Brick Stairs
+Brick Wall
+Bricks
+Brown Banner
+Brown Bed
+Brown Bundle
+Brown Candle
+Brown Candle Cake
+Brown Carpet
+Brown Concrete
+Brown Concrete Powder
+Brown Dye
+Brown Glazed Terracotta
+Brown Mushroom
+Brown Mushroom Block
+Brown Shulker Box
+Brown Stained Glass
+Brown Stained Glass Pane
+Brown Terracotta
+Brown Wall Banner
+Brown Wool
+Brush
+Bsy
+Bubble Column
+Bubble Coral
+Bubble Coral Block
+Bubble Coral Fan
+Bubble Coral Wall Fan
+Bucket
+Bucket of Axolotl
+Bucket of Cod
+Bucket of Pufferfish
+Bucket of Salmon
+Bucket of Tadpole
+Bucket of Tropical Fish
+Budding Amethyst
+Bundle
+Burn Pottery Sherd
+Burning Furnace
+C Zx
+C5b
+C5c
+C6p
+C6s
+C79
+Cached Regex
+Cactus
+Cactus Green
+Cake
+Cake Block
+Cake with Black Candle
+Cake with Blue Candle
+Cake with Brown Candle
+Cake with Cyan Candle
+Cake with Gray Candle
+Cake with Green Candle
+Cake with Light Blue Candle
+Cake with Light Gray Candle
+Cake with Lime Candle
+Cake with Magenta Candle
+Cake with Orange Candle
+Cake with Pink Candle
+Cake with Purple Candle
+Cake with Red Candle
+Cake with White Candle
+Cake with Yellow Candle
+Calcite
+Calibrated Sculk Sensor
+Camel Spawn Egg
+Campfire
+Candle
+Candle Cake
+Cannot Start Disabled
+Cant Log Local
+Carpet
+Carrot
+Carrot Item
+Carrot On A Stick
+Carrot Stick
+Carrot on a Stick
+Carrots
+Cartography Table
+Carved Pumpkin
+Cat Spawn Egg
+Caught Fish
+Cauldron
+Cauldron Item
+Cave Air
+Cave Spider Spawn Egg
+Cave Vines
+Cave Vines Plant
+Cbc
+Cbz
+Cdd
+Chain
+Chain Command Block
+Chainmail Boots
+Chainmail Chestplate
+Chainmail Helmet
+Chainmail Leggings
+Charcoal
+Cherry Boat
+Cherry Button
+Cherry Chest Boat
+Cherry Door
+Cherry Fence
+Cherry Fence Gate
+Cherry Hanging Sign
+Cherry Leaves
+Cherry Log
+Cherry Planks
+Cherry Pressure Plate
+Cherry Sapling
+Cherry Sign
+Cherry Slab
+Cherry Stairs
+Cherry Trapdoor
+Cherry Wall Hanging Sign
+Cherry Wall Sign
+Cherry Wood
+Chest
+Chest Minecart
+Chicken
+Chicken Spawn Egg
+Chipped Anvil
+Chisel
+Chiseled Bookshelf
+Chiseled Copper
+Chiseled Deepslate
+Chiseled Nether Bricks
+Chiseled Polished Blackstone
+Chiseled Quartz Block
+Chiseled Red Sandstone
+Chiseled Resin Bricks
+Chiseled Sandstone
+Chiseled Stone Bricks
+Chiseled Tuff
+Chiseled Tuff Bricks
+Chorus Flower
+Chorus Fruit
+Chorus Fruit Popped
+Chorus Plant
+Ci0
+Cii
+Clay
+Clay Ball
+Clay Brick
+Clickable
+Clock
+Close
+Closed Connection
+Closed Eyeblossom
+Coal
+Coal Block
+Coal Ore
+Coarse Dirt
+Coast Armor Trim Smithing Template
+Cobble Wall
+Cobbled Deepslate
+Cobbled Deepslate Slab
+Cobbled Deepslate Stairs
+Cobbled Deepslate Wall
+Cobblestone
+Cobblestone Slab
+Cobblestone Stairs
+Cobblestone Wall
+Cobweb
+Cocoa
+Cocoa Beans
+Cod
+Cod Bucket
+Cod Spawn Egg
+Codes Prefix
+Colon
+Comma
+Command
+Command Block
+Command Block Minecart
+Command Chain
+Command Minecart
+Command Repeating
+Comparator
+Compass
+Composter
+Concrete
+Concrete Powder
+Conduit
+Config Prefix
+Config Prefix Datasource
+Config Reloaded
+Connection Timeout
+Connection Timeout Counter
+Contains
+Continue
+Continue Evict
+Cooked Beef
+Cooked Chicken
+Cooked Cod
+Cooked Fish
+Cooked Mutton
+Cooked Porkchop
+Cooked Rabbit
+Cooked Salmon
+Cookie
+Copper Block
+Copper Bulb
+Copper Door
+Copper Grate
+Copper Ingot
+Copper Ore
+Copper Trapdoor
+Cornflower
+Count
+Cow Spawn Egg
+Coy
+Cpc
+Cracked Deepslate Bricks
+Cracked Deepslate Tiles
+Cracked Nether Bricks
+Cracked Polished Blackstone Bricks
+Cracked Stone Bricks
+Craft
+Crafter
+Crafting Table
+Creaking
+Creaking Heart
+Creaking Spawn Egg
+Create
+Creative
+Creeper Banner Pattern
+Creeper Head
+Creeper Spawn Egg
+Creeper Wall Head
+Crimson Button
+Crimson Door
+Crimson Fence
+Crimson Fence Gate
+Crimson Fungus
+Crimson Hanging Sign
+Crimson Hyphae
+Crimson Nylium
+Crimson Planks
+Crimson Pressure Plate
+Crimson Roots
+Crimson Sign
+Crimson Slab
+Crimson Stairs
+Crimson Stem
+Crimson Trapdoor
+Crimson Wall Hanging Sign
+Crimson Wall Sign
+Crops
+Crossbow
+Crying Obsidian
+Csy
+Custom
+Cut Copper
+Cut Copper Slab
+Cut Copper Stairs
+Cut Red Sandstone
+Cut Red Sandstone Slab
+Cut Sandstone
+Cut Sandstone Slab
+Cyan Banner
+Cyan Bed
+Cyan Bundle
+Cyan Candle
+Cyan Candle Cake
+Cyan Carpet
+Cyan Concrete
+Cyan Concrete Powder
+Cyan Dye
+Cyan Glazed Terracotta
+Cyan Shulker Box
+Cyan Stained Glass
+Cyan Stained Glass Pane
+Cyan Terracotta
+Cyan Wall Banner
+Cyan Wool
+D Zx
+D3x
+D9y
+Da9
+Damaged Anvil
+Dandelion
+Dandelion Yellow
+Danger Pottery Sherd
+Dark Oak Boat
+Dark Oak Button
+Dark Oak Chest Boat
+Dark Oak Door
+Dark Oak Door Item
+Dark Oak Fence
+Dark Oak Fence Gate
+Dark Oak Hanging Sign
+Dark Oak Leaves
+Dark Oak Log
+Dark Oak Planks
+Dark Oak Pressure Plate
+Dark Oak Sapling
+Dark Oak Sign
+Dark Oak Slab
+Dark Oak Stairs
+Dark Oak Trapdoor
+Dark Oak Wall Hanging Sign
+Dark Oak Wall Sign
+Dark Oak Wood
+Dark Prismarine
+Dark Prismarine Slab
+Dark Prismarine Stairs
+Daylight Detector
+Daylight Detector Inverted
+Days
+Db2
+Db4
+Ddi
+De5
+Dead Brain Coral
+Dead Brain Coral Block
+Dead Brain Coral Fan
+Dead Brain Coral Wall Fan
+Dead Bubble Coral
+Dead Bubble Coral Block
+Dead Bubble Coral Fan
+Dead Bubble Coral Wall Fan
+Dead Bush
+Dead Connection Message
+Dead Coral
+Dead Fire Coral
+Dead Fire Coral Block
+Dead Fire Coral Fan
+Dead Fire Coral Wall Fan
+Dead Horn Coral
+Dead Horn Coral Block
+Dead Horn Coral Fan
+Dead Horn Coral Wall Fan
+Dead Tube Coral
+Dead Tube Coral Block
+Dead Tube Coral Fan
+Dead Tube Coral Wall Fan
+Debug
+Debug Int
+Debug Stick
+Decorated Pot
+Deepslate
+Deepslate Brick Slab
+Deepslate Brick Stairs
+Deepslate Brick Wall
+Deepslate Bricks
+Deepslate Coal Ore
+Deepslate Copper Ore
+Deepslate Diamond Ore
+Deepslate Emerald Ore
+Deepslate Gold Ore
+Deepslate Iron Ore
+Deepslate Lapis Ore
+Deepslate Redstone Ore
+Deepslate Tile Slab
+Deepslate Tile Stairs
+Deepslate Tile Wall
+Deepslate Tiles
+Default
+Default Keepalive Time
+Default Pool Size
+Delete
+Delim Start
+Delim Stop
+Delim Str
+Desc
+Detect Logger Name Mismatch
+Detect Logger Name Mismatch Property
+Detector Rail
+Diamond
+Diamond Axe
+Diamond Barding
+Diamond Block
+Diamond Boots
+Diamond Chestplate
+Diamond Helmet
+Diamond Hoe
+Diamond Horse Armor
+Diamond Leggings
+Diamond Ore
+Diamond Pickaxe
+Diamond Shovel
+Diamond Spade
+Diamond Sword
+Diode
+Diode Block Off
+Diode Block On
+Diorite
+Diorite Slab
+Diorite Stairs
+Diorite Wall
+Dirt
+Dirt Path
+Dirty Bit Autocommit
+Dirty Bit Catalog
+Dirty Bit Isolation
+Dirty Bit Nettimeout
+Dirty Bit Readonly
+Dirty Bit Schema
+Disc Fragment
+Disc Fragment 5
+Dispenser
+Div
+Do Not Evict
+Dollar Sign
+Dolphin Spawn Egg
+Donkey Spawn Egg
+Double
+Double Plant
+Double Quote
+Double Step
+Double Stone Slab2
+Doy
+Dragon Breath
+Dragon Egg
+Dragon Head
+Dragon Wall Head
+Dragons Breath
+Dried Kelp
+Dried Kelp Block
+Dripstone Block
+Dropper
+Drowned Spawn Egg
+Dsy
+Dune Armor Trim Smithing Template
+Duplicated
+Dwb
+Dxj
+Dye
+E Zx
+E1deg
+E1zty5y
+E4x
+E7i
+E94
+Earlier
+Eat
+Echo Shard
+Egg
+Ejw
+Elapsed Acquired Histogram
+Elapsed Acquired Summary
+Elapsed Borrowed Histogram
+Elapsed Creation Histogram
+Elapsed Creation Summary
+Elapsed Usage Summary
+Elder Guardian Spawn Egg
+Elytra
+Emerald
+Emerald Block
+Emerald Ore
+Empty Map
+Enchanted Book
+Enchanted Golden Apple
+Enchanting Table
+Enchantment Table
+End Bricks
+End Crystal
+End Gateway
+End Portal
+End Portal Frame
+End Rod
+End Stone
+End Stone Brick Slab
+End Stone Brick Stairs
+End Stone Brick Wall
+End Stone Bricks
+Ender Chest
+Ender Dragon Spawn Egg
+Ender Eye
+Ender Pearl
+Ender Portal
+Ender Portal Frame
+Ender Stone
+Enderman Spawn Egg
+Endermite Spawn Egg
+English
+Eoy
+Eqfb
+Equals Sign
+Error
+Error Codes
+Error Int
+Error States
+Escape Char
+Esy
+Evicted Connection Message
+Evoker Spawn Egg
+Exclamation Point
+Exists
+Exp Bottle
+Experience Bottle
+Explorer Pottery Sherd
+Explosive Minecart
+Exposed Chiseled Copper
+Exposed Copper
+Exposed Copper Bulb
+Exposed Copper Door
+Exposed Copper Grate
+Exposed Copper Trapdoor
+Exposed Cut Copper
+Exposed Cut Copper Slab
+Exposed Cut Copper Stairs
+Eye Armor Trim Smithing Template
+Eye Of Ender
+Eye of Ender
+Eyeblossom
+F J
+F Zx
+F0f
+F1h6mp
+F2ys5
+F39
+F5n
+F5y
+F9o
+Failed
+Failed Initialization
+False
+Farmland
+Faux Lock
+Feather
+Fence
+Fence Gate
+Fermented Spider Eye
+Fern
+Fg7
+Field
+Field Masoned Banner Pattern
+Filled Map
+Fillout
+Fire
+Fire Charge
+Fire Coral
+Fire Coral Block
+Fire Coral Fan
+Fire Coral Wall Fan
+Fireball
+Firework
+Firework Charge
+Firework Rocket
+Firework Star
+Fish
+Fishing Rod
+Fletching Table
+Flint
+Flint And Steel
+Flint and Steel
+Flow Armor Trim Smithing Template
+Flow Banner Pattern
+Flow Pottery Sherd
+Flower Banner Pattern
+Flower Pot
+Flower Pot Item
+Flowering Azalea
+Flowering Azalea Leaves
+Fmf
+Fox Spawn Egg
+Friend Pottery Sherd
+Frog Spawn Egg
+Frogspawn
+From
+Frosted Ice
+Fsy
+Furnace
+Furnace Minecart
+G Zx
+G74
+G7l
+G98
+G99
+Game Started
+Getter Pattern
+Gg3
+Ghast Spawn Egg
+Ghast Tear
+Gilded Blackstone
+Glass
+Glass Bottle
+Glass Pane
+Glistering Melon Slice
+Globe Banner Pattern
+Glow Berries
+Glow Ink Sac
+Glow Item Frame
+Glow Lichen
+Glow Squid Spawn Egg
+Glowing Redstone Ore
+Glowstone
+Glowstone Dust
+Gmx
+Goat Horn
+Goat Spawn Egg
+Gold Axe
+Gold Barding
+Gold Block
+Gold Boots
+Gold Chestplate
+Gold Helmet
+Gold Hoe
+Gold Ingot
+Gold Leggings
+Gold Nugget
+Gold Ore
+Gold Pickaxe
+Gold Plate
+Gold Record
+Gold Spade
+Gold Sword
+Golden Apple
+Golden Axe
+Golden Boots
+Golden Carrot
+Golden Chestplate
+Golden Helmet
+Golden Hoe
+Golden Horse Armor
+Golden Leggings
+Golden Pickaxe
+Golden Shovel
+Golden Sword
+Granite
+Granite Slab
+Granite Stairs
+Granite Wall
+Grass
+Grass Block
+Grass Path
+Gravel
+Gray Banner
+Gray Bed
+Gray Bundle
+Gray Candle
+Gray Candle Cake
+Gray Carpet
+Gray Concrete
+Gray Concrete Powder
+Gray Dye
+Gray Glazed Terracotta
+Gray Shulker Box
+Gray Stained Glass
+Gray Stained Glass Pane
+Gray Terracotta
+Gray Wall Banner
+Gray Wool
+Green Banner
+Green Bed
+Green Bundle
+Green Candle
+Green Candle Cake
+Green Carpet
+Green Concrete
+Green Concrete Powder
+Green Dye
+Green Glazed Terracotta
+Green Record
+Green Shulker Box
+Green Stained Glass
+Green Stained Glass Pane
+Green Terracotta
+Green Wall Banner
+Green Wool
+Grilled Pork
+Grindstone
+Gsy
+Guardian Spawn Egg
+Guess The Number
+Gunpowder
+Guster Banner Pattern
+Guster Pottery Sherd
+Gvw
+Gwe
+Gyhd
+Gym
+H 5
+H Zx
+H1w
+H6f
+H96
+Ha0l
+Handlers
+Hanging Roots
+Hard Clay
+Hay Bale
+Hay Block
+Heart Of The Sea
+Heart Pottery Sherd
+Heart of the Sea
+Heartbreak Pottery Sherd
+Heavy Core
+Heavy Weighted Pressure Plate
+Heg
+Hexadecimal
+High
+Hm6l
+Hoglin Spawn Egg
+Honey Block
+Honey Bottle
+Honeycomb
+Honeycomb Block
+Hopper
+Hopper Minecart
+Horn Coral
+Horn Coral Block
+Horn Coral Fan
+Horn Coral Wall Fan
+Horse Spawn Egg
+Host Armor Trim Smithing Template
+Hours
+Hoverable
+Howl Pottery Sherd
+Hoy
+Hq2
+Hr0
+Hsy
+Huge Mushroom 1
+Huge Mushroom 2
+Hunt
+Husk Spawn Egg
+I 4
+I Zx
+I33
+I9m
+Ice
+Ici
+Icq
+Id Characters
+Idle Timeout
+Iel
+Ignore
+Iii
+Iij
+Iiji
+Iijl
+Iil
+Ima
+In Cooldown
+In Use
+In5
+Infested Chiseled Stone Bricks
+Infested Cobblestone
+Infested Cracked Stone Bricks
+Infested Deepslate
+Infested Mossy Stone Bricks
+Infested Stone
+Infested Stone Bricks
+Info
+Info Int
+Initialization State
+Ink Sac
+Ink Sack
+Insert
+Into
+Invalid Arguments
+Ioe
+Ion
+Ioy
+Iron Axe
+Iron Barding
+Iron Bars
+Iron Block
+Iron Boots
+Iron Chestplate
+Iron Door
+Iron Door Block
+Iron Fence
+Iron Golem Spawn Egg
+Iron Helmet
+Iron Hoe
+Iron Horse Armor
+Iron Ingot
+Iron Leggings
+Iron Nugget
+Iron Ore
+Iron Pickaxe
+Iron Plate
+Iron Shovel
+Iron Spade
+Iron Sword
+Iron Trapdoor
+Isflat
+Isy
+Item Frame
+Itt
+Iyr
+Izzl
+J Zx
+J08
+J0e
+J20
+Jack O Lantern
+Jack o Lantern
+Jdbc
+Jdbcm
+Jdbcu
+Jigsaw
+Jjl
+Jmx
+Jndi
+Jndif
+Jsono
+Jsy
+Jukebox
+Jungle Boat
+Jungle Button
+Jungle Chest Boat
+Jungle Door
+Jungle Door Item
+Jungle Fence
+Jungle Fence Gate
+Jungle Hanging Sign
+Jungle Leaves
+Jungle Log
+Jungle Planks
+Jungle Pressure Plate
+Jungle Sapling
+Jungle Sign
+Jungle Slab
+Jungle Stairs
+Jungle Trapdoor
+Jungle Wall Hanging Sign
+Jungle Wall Sign
+Jungle Wood
+Jungle Wood Stairs
+Jwl
+Jy9
+Jz0c0
+Jz0c1
+Jzz
+K Zx
+K1oqc
+Kab
+Kelp
+Kelp Plant
+Key
+Khv
+Kigq
+Knowledge Book
+Koa
+Koy
+Ksy
+L Zx
+L83
+L8y
+L9x
+Label Names
+Ladder
+Lantern
+Lapis Block
+Lapis Lazuli
+Lapis Lazuli Block
+Lapis Lazuli Ore
+Lapis Ore
+Large Amethyst Bud
+Large Fern
+Lava
+Lava Bucket
+Lava Cauldron
+Lc3
+Lead
+Leash
+Leather
+Leather Boots
+Leather Cap
+Leather Chestplate
+Leather Helmet
+Leather Horse Armor
+Leather Jacket
+Leather Leggings
+Leather Pants
+Leather Tunic
+Leaves
+Leaves 2
+Lectern
+Left
+Left Arrow
+Left Bracket
+Left Curl Brace
+Left Parenthesis
+Level
+Level Up
+Lever
+Light
+Light Blue Banner
+Light Blue Bed
+Light Blue Bundle
+Light Blue Candle
+Light Blue Candle Cake
+Light Blue Carpet
+Light Blue Concrete
+Light Blue Concrete Powder
+Light Blue Dye
+Light Blue Glazed Terracotta
+Light Blue Shulker Box
+Light Blue Stained Glass
+Light Blue Stained Glass Pane
+Light Blue Terracotta
+Light Blue Wall Banner
+Light Blue Wool
+Light Gray Banner
+Light Gray Bed
+Light Gray Bundle
+Light Gray Candle
+Light Gray Candle Cake
+Light Gray Carpet
+Light Gray Concrete
+Light Gray Concrete Powder
+Light Gray Dye
+Light Gray Glazed Terracotta
+Light Gray Shulker Box
+Light Gray Stained Glass
+Light Gray Stained Glass Pane
+Light Gray Terracotta
+Light Gray Wall Banner
+Light Gray Wool
+Light Weighted Pressure Plate
+Lightning Rod
+Lilac
+Lily Of The Valley
+Lily Pad
+Lime Banner
+Lime Bed
+Lime Bundle
+Lime Candle
+Lime Candle Cake
+Lime Carpet
+Lime Concrete
+Lime Concrete Powder
+Lime Dye
+Lime Glazed Terracotta
+Lime Shulker Box
+Lime Stained Glass
+Lime Stained Glass Pane
+Lime Terracotta
+Lime Wall Banner
+Lime Wool
+Limit
+Line
+Lingering Potion
+Lk1
+Llama Spawn Egg
+Lm2
+Locked Chest
+Lodestone
+Log
+Log 2
+Logger
+Logger Name Mismatch Url
+Long Grass
+Loom
+Lowercase Alpha
+Lql
+Lsqle
+Lsy
+M Zx
+M08
+M66
+Mace
+Magenta Banner
+Magenta Bed
+Magenta Bundle
+Magenta Candle
+Magenta Candle Cake
+Magenta Carpet
+Magenta Concrete
+Magenta Concrete Powder
+Magenta Dye
+Magenta Glazed Terracotta
+Magenta Shulker Box
+Magenta Stained Glass
+Magenta Stained Glass Pane
+Magenta Terracotta
+Magenta Wall Banner
+Magenta Wool
+Magma
+Magma Block
+Magma Cream
+Magma Cube Spawn Egg
+Mangrove Boat
+Mangrove Button
+Mangrove Chest Boat
+Mangrove Door
+Mangrove Fence
+Mangrove Fence Gate
+Mangrove Hanging Sign
+Mangrove Leaves
+Mangrove Log
+Mangrove Planks
+Mangrove Pressure Plate
+Mangrove Propagule
+Mangrove Roots
+Mangrove Sign
+Mangrove Slab
+Mangrove Stairs
+Mangrove Trapdoor
+Mangrove Wall Hanging Sign
+Mangrove Wall Sign
+Mangrove Wood
+Map
+Marker Factory
+Math
+Max Data Value
+Max Id
+Max Lifetime
+Max Permits
+Mcv
+Md3
+Mdc
+Mdca
+Mdcb
+Mdcc
+Me 
+Me7
+Medium Amethyst Bud
+Melon
+Melon Block
+Melon Seeds
+Melon Slice
+Melon Stem
+Method
+Metric Category
+Metric Name Active Connections
+Metric Name Connect
+Metric Name Idle Connections
+Metric Name Max Connections
+Metric Name Min Connections
+Metric Name Pending Connections
+Metric Name Timeout Rate
+Metric Name Total Connections
+Metric Name Usage
+Metric Name Wait
+Microseconds
+Milk Bucket
+Milliseconds
+Mine
+Minecart
+Minecart with Chest
+Minecart with Command Block
+Minecart with Furnace
+Minecart with Hopper
+Minecart with TNT
+Miner Pottery Sherd
+Minus
+Minutes
+Mmdca
+Mob Spawner
+Mojang Banner Pattern
+Monster Egg
+Monster Eggs
+Mooshroom Spawn Egg
+Moss Block
+Moss Carpet
+Mossy Cobblestone
+Mossy Cobblestone Slab
+Mossy Cobblestone Stairs
+Mossy Cobblestone Wall
+Mossy Stone Brick Slab
+Mossy Stone Brick Stairs
+Mossy Stone Brick Wall
+Mossy Stone Bricks
+Mourner Pottery Sherd
+Moving Piston
+Mpc
+Msy
+Mud
+Mud Brick Slab
+Mud Brick Stairs
+Mud Brick Wall
+Mud Bricks
+Muddy Mangrove Roots
+Mule Spawn Egg
+Multiple Bindings Url
+Mushroom Soup
+Mushroom Stem
+Mushroom Stew
+Music Disc
+Music Disc 11
+Music Disc 13
+Music Disc 5
+Music Disc Blocks
+Music Disc Cat
+Music Disc Chirp
+Music Disc Creator
+Music Disc Creator Music Box
+Music Disc Far
+Music Disc Mall
+Music Disc Mellohi
+Music Disc Otherside
+Music Disc Pigstep
+Music Disc Precipice
+Music Disc Relic
+Music Disc Stal
+Music Disc Strad
+Music Disc Wait
+Music Disc Ward
+Mutton
+Mxb
+Mycel
+Mycelium
+N Zx
+N6a
+N6s
+Na Subst
+Na6
+Name Cache
+Name Tag
+Names
+Nan
+Nanoseconds
+Nautilus Shell
+Nc9
+Nether Brick
+Nether Brick Fence
+Nether Brick Item
+Nether Brick Slab
+Nether Brick Stairs
+Nether Brick Wall
+Nether Bricks
+Nether Fence
+Nether Gold Ore
+Nether Portal
+Nether Quartz
+Nether Quartz Ore
+Nether Sprouts
+Nether Stalk
+Nether Star
+Nether Wart
+Nether Wart Block
+Nether Warts
+Netherite Axe
+Netherite Block
+Netherite Boots
+Netherite Chestplate
+Netherite Helmet
+Netherite Hoe
+Netherite Ingot
+Netherite Leggings
+Netherite Pickaxe
+Netherite Scrap
+Netherite Shovel
+Netherite Sword
+Netherite Upgrade Smithing Template
+Netherrack
+Ngi
+Ngi2zt
+No Leak
+No Static Mdc Binder Url
+No Staticloggerbinder Url
+Nop
+Nop Fallback Factory
+Nop Fallback Initialization
+Nop Logger
+Nopl
+Nopmdca
+Not
+Not Enough Permissions
+Not In Use
+Note Block
+Noy
+Nq9
+Nsy
+Null
+Null Lf Url
+Null Mdca Url
+Num 0
+Num 1
+Num 2
+Num 3
+Num 4
+Num 5
+Num 6
+Num 7
+Num 8
+Num 9
+Num Sign
+Number Not Found
+Numeric
+O Zx
+O35
+O38
+O4m
+O6k
+Oak Boat
+Oak Button
+Oak Chest Boat
+Oak Door
+Oak Fence
+Oak Fence Gate
+Oak Hanging Sign
+Oak Leaves
+Oak Log
+Oak Planks
+Oak Pressure Plate
+Oak Sapling
+Oak Sign
+Oak Slab
+Oak Stairs
+Oak Trapdoor
+Oak Wall Hanging Sign
+Oak Wall Sign
+Oak Wood
+Observer
+Obsidian
+Ocelot Spawn Egg
+Ochre Froglight
+Off
+Offset
+Ogu5z
+Ogy5m
+Ominous Bottle
+Ominous Trial Key
+Ominous Vault
+Ongoing Initialization
+Ooy
+Open
+Open Eyeblossom
+Orange Banner
+Orange Bed
+Orange Bundle
+Orange Candle
+Orange Candle Cake
+Orange Carpet
+Orange Concrete
+Orange Concrete Powder
+Orange Dye
+Orange Glazed Terracotta
+Orange Shulker Box
+Orange Stained Glass
+Orange Stained Glass Pane
+Orange Terracotta
+Orange Tulip
+Orange Wall Banner
+Orange Wool
+Orb Pickup
+Order
+Osy
+Otf
+Otr
+Ou6
+Owm0nwu0y
+Oxeye Daisy
+Oxidized Chiseled Copper
+Oxidized Copper
+Oxidized Copper Bulb
+Oxidized Copper Door
+Oxidized Copper Grate
+Oxidized Copper Trapdoor
+Oxidized Cut Copper
+Oxidized Cut Copper Slab
+Oxidized Cut Copper Stairs
+P Zx
+P01
+P02
+P03
+P0f
+P23
+P2o
+Packed Ice
+Packed Mud
+Painting
+Pale Hanging Moss
+Pale Moss Block
+Pale Moss Carpet
+Pale Oak Boat
+Pale Oak Button
+Pale Oak Chest Boat
+Pale Oak Door
+Pale Oak Fence
+Pale Oak Fence Gate
+Pale Oak Hanging Sign
+Pale Oak Leaves
+Pale Oak Log
+Pale Oak Planks
+Pale Oak Pressure Plate
+Pale Oak Sapling
+Pale Oak Sign
+Pale Oak Slab
+Pale Oak Stairs
+Pale Oak Trapdoor
+Pale Oak Wall Hanging Sign
+Pale Oak Wall Sign
+Pale Oak Wood
+Panda Spawn Egg
+Paper
+Parameter
+Parrot Spawn Egg
+Password
+Pearlescent Froglight
+Peony
+Percent
+Period
+Petrified Oak Slab
+Phantom Membrane
+Phantom Spawn Egg
+Pig Spawn Egg
+Piglin
+Piglin Banner Pattern
+Piglin Brute
+Piglin Brute Spawn Egg
+Piglin Head
+Piglin Spawn Egg
+Piglin Wall Head
+Pillager Spawn Egg
+Pink Banner
+Pink Bed
+Pink Bundle
+Pink Candle
+Pink Candle Cake
+Pink Carpet
+Pink Concrete
+Pink Concrete Powder
+Pink Dye
+Pink Glazed Terracotta
+Pink Petals
+Pink Shulker Box
+Pink Stained Glass
+Pink Stained Glass Pane
+Pink Terracotta
+Pink Tulip
+Pink Wall Banner
+Pink Wool
+Piston
+Piston Base
+Piston Extension
+Piston Head
+Piston Moving Piece
+Piston Sticky Base
+Pitcher Crop
+Pitcher Plant
+Pitcher Pod
+Pkcs5p
+Place
+Player Deleted
+Player Head
+Player Not Found
+Player Only Command
+Player Points
+Player Wall Head
+Plenty Pottery Sherd
+Plus Sign
+Pm2
+Podzol
+Pointed Dripstone
+Points
+Points Added
+Points Removed
+Points Set
+Poisonous Potato
+Polar Bear Spawn Egg
+Polished Andesite
+Polished Andesite Slab
+Polished Andesite Stairs
+Polished Basalt
+Polished Blackstone
+Polished Blackstone Brick Slab
+Polished Blackstone Brick Stairs
+Polished Blackstone Brick Wall
+Polished Blackstone Bricks
+Polished Blackstone Button
+Polished Blackstone Pressure Plate
+Polished Blackstone Slab
+Polished Blackstone Stairs
+Polished Blackstone Wall
+Polished Deepslate
+Polished Deepslate Slab
+Polished Deepslate Stairs
+Polished Deepslate Wall
+Polished Diorite
+Polished Diorite Slab
+Polished Diorite Stairs
+Polished Granite
+Polished Granite Slab
+Polished Granite Stairs
+Polished Tuff
+Polished Tuff Slab
+Polished Tuff Stairs
+Polished Tuff Wall
+Popped Chorus Fruit
+Poppy
+Pork
+Porkchop
+Portal
+Post
+Potato
+Potato Item
+Potatoes
+Potion
+Potted Acacia Sapling
+Potted Allium
+Potted Azalea Bush
+Potted Azure Bluet
+Potted Bamboo
+Potted Birch Sapling
+Potted Blue Orchid
+Potted Brown Mushroom
+Potted Cactus
+Potted Cherry Sapling
+Potted Closed Eyeblossom
+Potted Cornflower
+Potted Crimson Fungus
+Potted Crimson Roots
+Potted Dandelion
+Potted Dark Oak Sapling
+Potted Dead Bush
+Potted Fern
+Potted Flowering Azalea Bush
+Potted Jungle Sapling
+Potted Lily Of The Valley
+Potted Mangrove Propagule
+Potted Oak Sapling
+Potted Open Eyeblossom
+Potted Orange Tulip
+Potted Oxeye Daisy
+Potted Pale Oak Sapling
+Potted Pink Tulip
+Potted Poppy
+Potted Red Mushroom
+Potted Red Tulip
+Potted Spruce Sapling
+Potted Torchflower
+Potted Warped Fungus
+Potted Warped Roots
+Potted White Tulip
+Potted Wither Rose
+Pottery Shard Archer
+Pottery Shard Arms Up
+Pottery Shard Prize
+Pottery Shard Skull
+Powder Snow
+Powder Snow Bucket
+Powder Snow Cauldron
+Powered Minecart
+Powered Rail
+Poy
+Pp3
+Primary
+Prismarine
+Prismarine Brick Slab
+Prismarine Brick Stairs
+Prismarine Bricks
+Prismarine Crystals
+Prismarine Shard
+Prismarine Slab
+Prismarine Stairs
+Prismarine Wall
+Prize Pottery Sherd
+Psy
+Pufferfish
+Pufferfish Bucket
+Pufferfish Spawn Egg
+Pumpkin
+Pumpkin Pie
+Pumpkin Seeds
+Pumpkin Stem
+Purple Banner
+Purple Bed
+Purple Bundle
+Purple Candle
+Purple Candle Cake
+Purple Carpet
+Purple Concrete
+Purple Concrete Powder
+Purple Dye
+Purple Glazed Terracotta
+Purple Shulker Box
+Purple Stained Glass
+Purple Stained Glass Pane
+Purple Terracotta
+Purple Wall Banner
+Purple Wool
+Purpur Block
+Purpur Double Slab
+Purpur Pillar
+Purpur Slab
+Purpur Stairs
+Px8
+Py6
+Q 7
+Q Zx
+Q0a
+Q4y
+Qk 
+Qsy
+Quartz
+Quartz Block
+Quartz Bricks
+Quartz Ore
+Quartz Pillar
+Quartz Slab
+Quartz Stairs
+Question Mark
+R Zx
+R28
+R3h
+R5p
+R94
+Rabbit
+Rabbit Foot
+Rabbit Hide
+Rabbit Spawn Egg
+Rabbit Stew
+Rail
+Rails
+Raiser Armor Trim Smithing Template
+Random
+Ravager Spawn Egg
+Raw Beef
+Raw Chicken
+Raw Cod
+Raw Copper
+Raw Copper Block
+Raw Fish
+Raw Gold
+Raw Gold Block
+Raw Iron
+Raw Iron Block
+Raw Mutton
+Raw Porkchop
+Raw Rabbit
+Raw Salmon
+Reaction
+Record 10
+Record 11
+Record 12
+Record 3
+Record 4
+Record 5
+Record 6
+Record 7
+Record 8
+Record 9
+Record All Events
+Recovery Compass
+Red
+Red Banner
+Red Bed
+Red Bundle
+Red Candle
+Red Candle Cake
+Red Carpet
+Red Concrete
+Red Concrete Powder
+Red Dye
+Red Glazed Terracotta
+Red Mushroom
+Red Mushroom Block
+Red Nether Brick
+Red Nether Brick Slab
+Red Nether Brick Stairs
+Red Nether Brick Wall
+Red Nether Bricks
+Red Rose
+Red Sand
+Red Sandstone
+Red Sandstone Slab
+Red Sandstone Stairs
+Red Sandstone Wall
+Red Shulker Box
+Red Stained Glass
+Red Stained Glass Pane
+Red Terracotta
+Red Tulip
+Red Wall Banner
+Red Wool
+Redstone
+Redstone Block
+Redstone Comparator
+Redstone Comparator Off
+Redstone Comparator On
+Redstone Dust
+Redstone Lamp
+Redstone Lamp Off
+Redstone Lamp On
+Redstone Ore
+Redstone Repeaters
+Redstone Torch
+Redstone Torch Off
+Redstone Torch On
+Redstone Wall Torch
+Redstone Wire
+Regex
+Registered
+Reinforced Deepslate
+Removed
+Repeater
+Repeating Command Block
+Replay Url
+Requested Api Version
+Reserved
+Reset States
+Resin Block
+Resin Brick
+Resin Brick Slab
+Resin Brick Stairs
+Resin Brick Wall
+Resin Bricks
+Resin Clump
+Respawn Anchor
+Rib Armor Trim Smithing Template
+Right Arrow
+Right Bracket
+Right Curl Brace
+Right Perenthesis
+Rnn
+Root
+Root Logger Name
+Rooted Dirt
+Rose Bush
+Rose Red
+Rotten Flesh
+Rsy
+Run Command
+Runtime
+Rzb
+S P
+S Zx
+S22
+S2q
+S8q
+S98
+Saddle
+Salmon
+Salmon Bucket
+Salmon Spawn Egg
+Sand
+Sandstone
+Sandstone Slab
+Sandstone Stairs
+Sandstone Wall
+Sapling
+Scaffolding
+Scrape Pottery Sherd
+Sculk
+Sculk Catalyst
+Sculk Sensor
+Sculk Shrieker
+Sculk Vein
+Scute
+Sd8d
+Sea Lantern
+Sea Pickle
+Seagrass
+Seconds
+Security Manager
+Security Manager Creation Already Attempt
+Seeds
+Select
+Semi Colon
+Sentry Armor Trim Smithing Template
+Sep
+Set
+Severe
+Sha
+Shaper Armor Trim Smithing Template
+Sheaf Pottery Sherd
+Shears
+Sheep Spawn Egg
+Shelter Pottery Sherd
+Shield
+Shift Left
+Shift Right
+Shoppinglist
+Short Grass
+Show Text
+Shroomlight
+Shulker Box
+Shulker Shell
+Shulker Spawn Egg
+Sign
+Sign Post
+Silence Armor Trim Smithing Template
+Silver Glazed Terracotta
+Silver Shulker Box
+Silverfish Spawn Egg
+Single Quote
+Singleton
+Skeleton Horse Spawn Egg
+Skeleton Skull
+Skeleton Spawn Egg
+Skeleton Wall Skull
+Skull
+Skull Banner Pattern
+Skull Item
+Skull Pottery Sherd
+Slash
+Slf4j
+Slime Ball
+Slime Block
+Slime Spawn Egg
+Small Amethyst Bud
+Small Dripleaf
+Smithing Table
+Smithing Template
+Smoker
+Smooth Basalt
+Smooth Brick
+Smooth Quartz
+Smooth Quartz Block
+Smooth Quartz Slab
+Smooth Quartz Stairs
+Smooth Red Sandstone
+Smooth Red Sandstone Slab
+Smooth Red Sandstone Stairs
+Smooth Sandstone
+Smooth Sandstone Slab
+Smooth Sandstone Stairs
+Smooth Stairs
+Smooth Stone
+Smooth Stone Slab
+Sniffer Egg
+Sniffer Spawn Egg
+Snort Pottery Sherd
+Snout Armor Trim Smithing Template
+Snow
+Snow Ball
+Snow Block
+Snow Golem Spawn Egg
+Snowball
+Soft Timeout Floor
+Soil
+Soul Campfire
+Soul Fire
+Soul Lantern
+Soul Sand
+Soul Soil
+Soul Torch
+Soul Wall Torch
+Soy
+Space
+Spawner
+Spawner Egg
+Speckled Melon
+Spectral Arrow
+Spider Eye
+Spider Spawn Egg
+Spire Armor Trim Smithing Template
+Splash Potion
+Sponge
+Spore Blossom
+Spruce Boat
+Spruce Button
+Spruce Chest Boat
+Spruce Door
+Spruce Door Item
+Spruce Fence
+Spruce Fence Gate
+Spruce Hanging Sign
+Spruce Leaves
+Spruce Log
+Spruce Planks
+Spruce Pressure Plate
+Spruce Sapling
+Spruce Sign
+Spruce Slab
+Spruce Stairs
+Spruce Trapdoor
+Spruce Wall Hanging Sign
+Spruce Wall Sign
+Spruce Wood
+Spruce Wood Stairs
+Spyglass
+Squid Spawn Egg
+Ssy
+Stained Clay
+Stained Glass
+Stained Glass Pane
+Standing Banner
+State In Use
+State Not In Use
+State Removed
+State Reserved
+Static Logger Binder Path
+Stationary Lava
+Stationary Water
+Step
+Stick
+Sticky Piston
+Stone
+Stone Axe
+Stone Brick Slab
+Stone Brick Stairs
+Stone Brick Wall
+Stone Bricks
+Stone Button
+Stone Hoe
+Stone Pickaxe
+Stone Plate
+Stone Pressure Plate
+Stone Shovel
+Stone Slab
+Stone Slab2
+Stone Spade
+Stone Stairs
+Stone Sword
+Stonecutter
+Storage Minecart
+Stray Spawn Egg
+Strider Spawn Egg
+String
+Stripped Acacia Log
+Stripped Acacia Wood
+Stripped Bamboo Block
+Stripped Birch Log
+Stripped Birch Wood
+Stripped Cherry Log
+Stripped Cherry Wood
+Stripped Crimson Hyphae
+Stripped Crimson Stem
+Stripped Dark Oak Log
+Stripped Dark Oak Wood
+Stripped Jungle Log
+Stripped Jungle Wood
+Stripped Mangrove Log
+Stripped Mangrove Wood
+Stripped Oak Log
+Stripped Oak Wood
+Stripped Pale Oak Log
+Stripped Pale Oak Wood
+Stripped Spruce Log
+Stripped Spruce Wood
+Stripped Warped Hyphae
+Stripped Warped Stem
+Structure Block
+Structure Void
+Subst Factory
+Substitute Logger Url
+Successful Initialization
+Sugar
+Sugar Cane
+Sugar Cane Block
+Suh
+Sul
+Sulphur
+Sum
+Sunflower
+Suspicious Gravel
+Suspicious Sand
+Suspicious Stew
+Sva
+Svt
+Sweet Berries
+Sweet Berry Bush
+Symbolic
+Syw
+T Zx
+T04
+T21
+T6 
+T6h
+TNT
+Table
+Tadpole Bucket
+Tadpole Spawn Egg
+Tall Grass
+Tall Seagrass
+Target
+Tdx
+Terracotta
+Tg9
+Thin Glass
+Tick
+Tide Armor Trim Smithing Template
+Tilde
+Timeunit Display Values
+Timeunits Descending
+Tinted Glass
+Tipped Arrow
+Tnt
+Tnt Minecart
+Torch
+Torchflower
+Torchflower Crop
+Torchflower Seeds
+Totem
+Totem Of Undying
+Totem of Undying
+Toy
+Trace
+Trace Int
+Trader Llama Spawn Egg
+Transaction None
+Transaction Read Committed
+Transaction Read Uncommitted
+Transaction Repeatable Read
+Transaction Serializable
+Transaction Sql Server Snapshot Isolation
+Trap Door
+Trapped Chest
+Trial Key
+Trial Spawner
+Trident
+Tripwire
+Tripwire Hook
+Trivia
+Tropical Fish
+Tropical Fish Bucket
+Tropical Fish Spawn Egg
+True
+Tsy
+Tube Coral
+Tube Coral Block
+Tube Coral Fan
+Tube Coral Wall Fan
+Tuff
+Tuff Brick Slab
+Tuff Brick Stairs
+Tuff Brick Wall
+Tuff Bricks
+Tuff Slab
+Tuff Stairs
+Tuff Wall
+Turtle Egg
+Turtle Helmet
+Turtle Scute
+Turtle Spawn Egg
+Twd
+Twf
+Twill
+Twisting Vines
+Twisting Vines Plant
+Ty6
+U B
+U Zx
+U0v
+U25
+U44
+Udt
+Uh3
+Uh9
+Uid
+Uih
+Underscore
+Uninitialized
+Unk
+Unknown Command
+Unknown Data Value
+Unreverse
+Unscramble
+Unsuccessful Init Msg
+Unsuccessful Init Url
+Up Arrow
+Update
+Uppercase Alpha
+Uri
+Uris
+Url
+Urlc
+User
+Usy
+Utf 8
+Uuid
+Uuuu
+V Zx
+V0l
+V51
+V9j
+Validation Timeout
+Values
+Variable
+Vault
+Verdant Froglight
+Version
+Version Mismatch
+Vex Armor Trim Smithing Template
+Vex Spawn Egg
+Villager No
+Villager Spawn Egg
+Vindicator Spawn Egg
+Vine
+Vines
+Void Air
+Voy
+Vsy
+Vvjm
+Vxh
+W S
+W W
+W Zx
+W3k
+W52
+Wall Banner
+Wall Sign
+Wall Torch
+Wandering Trader Spawn Egg
+Ward Armor Trim Smithing Template
+Warden Spawn Egg
+Warn
+Warn Int
+Warning
+Warped Button
+Warped Door
+Warped Fence
+Warped Fence Gate
+Warped Fungus
+Warped Fungus On A Stick
+Warped Hanging Sign
+Warped Hyphae
+Warped Nylium
+Warped Planks
+Warped Pressure Plate
+Warped Roots
+Warped Sign
+Warped Slab
+Warped Stairs
+Warped Stem
+Warped Trapdoor
+Warped Wall Hanging Sign
+Warped Wall Sign
+Warped Wart Block
+Watch
+Water
+Water Bucket
+Water Cauldron
+Water Lily
+Waxed Chiseled Copper
+Waxed Copper Block
+Waxed Copper Bulb
+Waxed Copper Door
+Waxed Copper Grate
+Waxed Copper Trapdoor
+Waxed Cut Copper
+Waxed Cut Copper Slab
+Waxed Cut Copper Stairs
+Waxed Exposed Chiseled Copper
+Waxed Exposed Copper
+Waxed Exposed Copper Bulb
+Waxed Exposed Copper Door
+Waxed Exposed Copper Grate
+Waxed Exposed Copper Trapdoor
+Waxed Exposed Cut Copper
+Waxed Exposed Cut Copper Slab
+Waxed Exposed Cut Copper Stairs
+Waxed Oxidized Chiseled Copper
+Waxed Oxidized Copper
+Waxed Oxidized Copper Bulb
+Waxed Oxidized Copper Door
+Waxed Oxidized Copper Grate
+Waxed Oxidized Copper Trapdoor
+Waxed Oxidized Cut Copper
+Waxed Oxidized Cut Copper Slab
+Waxed Oxidized Cut Copper Stairs
+Waxed Weathered Chiseled Copper
+Waxed Weathered Copper
+Waxed Weathered Copper Bulb
+Waxed Weathered Copper Door
+Waxed Weathered Copper Grate
+Waxed Weathered Copper Trapdoor
+Waxed Weathered Cut Copper
+Waxed Weathered Cut Copper Slab
+Waxed Weathered Cut Copper Stairs
+Wayfinder Armor Trim Smithing Template
+Weathered Chiseled Copper
+Weathered Copper
+Weathered Copper Bulb
+Weathered Copper Door
+Weathered Copper Grate
+Weathered Copper Trapdoor
+Weathered Cut Copper
+Weathered Cut Copper Slab
+Weathered Cut Copper Stairs
+Web
+Weeping Vines
+Weeping Vines Plant
+Wet Sponge
+Wheat
+Wheat Seeds
+Where
+White Banner
+White Bed
+White Bundle
+White Candle
+White Candle Cake
+White Carpet
+White Concrete
+White Concrete Powder
+White Dye
+White Glazed Terracotta
+White Shulker Box
+White Stained Glass
+White Stained Glass Pane
+White Terracotta
+White Tulip
+White Wall Banner
+White Wool
+Wild Armor Trim Smithing Template
+Wind Charge
+Witch Spawn Egg
+Wither Rose
+Wither Skeleton Skull
+Wither Skeleton Spawn Egg
+Wither Skeleton Wall Skull
+Wither Spawn Egg
+Wiv
+Wolf Armor
+Wolf Spawn Egg
+Wood
+Wood Axe
+Wood Button
+Wood Door
+Wood Double Step
+Wood Hoe
+Wood Pickaxe
+Wood Plate
+Wood Spade
+Wood Stairs
+Wood Step
+Wood Sword
+Wooden Axe
+Wooden Door
+Wooden Hoe
+Wooden Pickaxe
+Wooden Shovel
+Wooden Slab
+Wooden Sword
+Wool
+Workbench
+Writable Book
+Write
+Written Book
+Wrong Case
+Wsy
+Wyh
+X Zx
+X06
+X34
+X8ei
+Xa3k
+Xi0
+Xif
+Xo7
+Xoy
+Xsy
+Y Zx
+Y1hp
+Y1r
+Y3r
+Y5l
+Y6v
+Y81
+Y83
+Y8w
+Yellow Banner
+Yellow Bed
+Yellow Bundle
+Yellow Candle
+Yellow Candle Cake
+Yellow Carpet
+Yellow Concrete
+Yellow Concrete Powder
+Yellow Dye
+Yellow Flower
+Yellow Glazed Terracotta
+Yellow Shulker Box
+Yellow Stained Glass
+Yellow Stained Glass Pane
+Yellow Terracotta
+Yellow Wall Banner
+Yellow Wool
+Yoy
+Ysy
+Yt4
+Ytk
+Yxi
+Yyn
+Yyx
+Yyx08
+Yyx19
+Yyx2
+Yyx36
+Yyx4
+Yyx46
+Yyx56
+Yyx6
+Yyxm
+Yyxs
+Yyxsy
+Yyxy
+Yyxyyx
+Yyxyyx08
+Yyxyyx19
+Yyxyyx2
+Yyxyyx2n
+Yyxyyx3
+Yyxyyx36
+Yyxyyx3t
+Yyxyyx46
+Yyxyyx56
+Yyxyyx6
+Yyxyyxm
+Yyxyyxn
+Yyxyyxo
+Yyxyyxs
+Yyxyyxx
+Yyxyyxy
+Yyxyyxz
+Z Zx
+Z2v0ug
+Z3m
+Z7e
+Zc5
+Zfb
+Zgv
+Zie
+Zoglin Spawn Egg
+Zombie Head
+Zombie Horse Spawn Egg
+Zombie Pigman Spawn Egg
+Zombie Spawn Egg
+Zombie Villager Spawn Egg
+Zombie Wall Head
+Zombified Piglin Spawn Egg
+Zoy
+Zsy
+Ztr
+Ztz
+Zw5
+Zxq
+Zziii

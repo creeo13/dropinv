@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "crxgames",
+  "version": "${version}",
+  "name": "CrxGames",
+  "description": "Autonomous offline chat game solver and round radar for Minecraft, developed by creeo13.",
+  "authors": [
+    "creeo13"
+  ],
+  "contact": {},
+  "icon": "assets/crxgames/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.crx.crxgames.client.CrxGamesClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
